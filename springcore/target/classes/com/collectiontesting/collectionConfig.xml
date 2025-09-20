@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans 
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context 
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Your Spring beans go here -->
+	<bean id = "empBean" class = "com.collectiontesting.Emp">
+	<property name = "name">
+	<list>
+	<value>Jatin</value>
+	<value>Mayank</value>
+	<value>Raj</value>
+	<value>Golu</value>
+	</list></property>
+	<property name = "phone">
+	<list>
+	<value>456789</value>
+	<value>454569</value>
+	<value>654759</value>
+	<value>799845</value>
+	</list>
+	</property>
+	<property name = "address">
+	<set>
+	<value>Dhar</value>
+	<value>Indore</value>
+	<value>Ratlam</value>
+	<value>Ghatabillod</value>
+	</set>
+	</property>
+	<property name = "course">
+	<map>
+	<entry key = "Btech" value = "CS" />
+	<entry key = "BCA" value = "plane" />
+	<entry key = "BSC" value = "CS" />
+	<entry key = "Bcom" value = "CS" />
+	</map>
+	</property>
+	
+	
+	</bean>
+
+</beans>

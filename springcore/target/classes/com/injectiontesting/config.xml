@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans 
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context 
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Your Spring beans go here -->
+
+	<bean id = "addressBean" class = "com.injectiontesting.Address">
+		<property name = "village">
+		<value>Ghatabillod</value>
+		</property>
+		<property name = "city">
+		<value>Dhar</value>
+		</property>
+		<property name = "state">
+		<value>MP</value>
+		</property>
+	</bean>
+	<bean id = "studentBean" class = "com.injectiontesting.Student">
+		<property name = "studentId">
+		<value>2006</value>
+		</property>
+		<property name = "studentName">
+		<value>Jatin</value>
+		</property>
+		<property name = "address" ref = "addressBean">
+		</property>
+		</bean>
+</beans>
